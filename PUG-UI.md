@@ -40,3 +40,12 @@ After the successful registration of the user, the details will be saved in Cook
 •	To install pug: npm install PUG --save
 
 •	Created Views and public folder to store pug templates and CSS files.
+
+**Output**:
+
+**Contribution**:
+
+**Teja Devarapalli**:
+
+
+**Rahul Dhamerla**:
