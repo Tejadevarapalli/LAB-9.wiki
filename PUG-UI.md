@@ -43,6 +43,16 @@ After the successful registration of the user, the details will be saved in Cook
 
 **Output**:
 
+**Register page**:
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB-9/master/lab-9/Screenshots/registerpage.png)
+
+**Login page**:
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB-9/master/lab-9/Screenshots/loginpage.png)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB-9/master/lab-9/Screenshots/cookies.png)
+
+**Home page**:
+![](https://raw.githubusercontent.com/Tejadevarapalli/LAB-9/master/lab-9/Screenshots/homepage.png)
 **Contribution**:
 
 **Teja Devarapalli**:
