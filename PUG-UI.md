@@ -47,5 +47,13 @@ After the successful registration of the user, the details will be saved in Cook
 
 **Teja Devarapalli**:
 
+•	Implemented Register and home page.
+
+•	Implemented set and get cookies
+
 
 **Rahul Dhamerla**:
+
+•	Implemented Login page.
+
+•	Documentation.
