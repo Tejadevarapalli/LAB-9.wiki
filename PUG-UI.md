@@ -56,4 +56,4 @@ After the successful registration of the user, the details will be saved in Cook
 
 •	Implemented Login page.
 
-•	Documentation.
+•	Documentation,wiki and submission.
