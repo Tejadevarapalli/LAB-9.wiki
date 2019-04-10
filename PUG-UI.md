@@ -33,11 +33,11 @@ After the successful registration of the user, the details will be saved in Cook
 
 **Design/Implementation**:
 
-•	To create a new directory: npm init 
+•	**To create a new directory**: npm init 
 
-•	To Install Express: npm install express --save
+•	**To Install Expres**s: npm install express --save
 
-•	To install pug: npm install PUG --save
+•	**To install pug**: npm install PUG --save
 
 •	Created Views and public folder to store pug templates and CSS files.
 
